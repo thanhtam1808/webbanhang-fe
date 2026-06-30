@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --radius-sm: calc(var(--radius-lg) - 4px);
+  --radius-md: calc(var(--radius-lg) - 2px);
+  --radius-lg: 0.8rem;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+}
+
+/* Light theme (default) — TechZone (Material Design 3, Tech Blue) palette */
+:root {
+  --background: hsl(252 100% 98%); /* #faf8ff */
+  --foreground: hsl(220 41% 11%); /* #131b2e */
+  --card: hsl(0 0% 100%); /* #ffffff */
+  --card-foreground: hsl(220 41% 11%);
+  --primary: hsl(213 100% 37%); /* #0058be */
+  --primary-foreground: hsl(0 0% 100%);
+  --muted: hsl(233 100% 96%); /* #f2f3ff */
+  --muted-foreground: hsl(223 8% 27%); /* #424754 */
+  --border: hsl(228 12% 79%); /* #c2c6d6 */
+  --input: hsl(228 12% 79%);
+  --ring: hsl(213 100% 37%);
+  --destructive: hsl(0 65% 41%); /* #ba1a1a */
+  --destructive-foreground: hsl(0 0% 100%);
+  --accent: hsl(218 73% 50%); /* #2170e4 */
+  --accent-foreground: hsl(0 0% 100%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(220 41% 11%);
+  --secondary: hsl(216 19% 39%); /* #505f76 */
+  --secondary-foreground: hsl(0 0% 100%);
+  --sidebar: hsl(233 100% 96%);
+  --sidebar-foreground: hsl(220 41% 11%);
+  --sidebar-accent: hsl(232 100% 92%);
+  --sidebar-accent-foreground: hsl(220 41% 11%);
+  --sidebar-border: hsl(228 12% 79%);
+}
+
+/* Dark theme — TechZone dark mode (deep slate, Tech Blue accents) */
+.dark {
+  --background: hsl(222 47% 8%); /* #0f172a */
+  --foreground: hsl(228 67% 94%); /* #eef0ff */
+  --card: hsl(217 33% 17%); /* #1e293b */
+  --card-foreground: hsl(228 67% 94%);
+  --primary: hsl(213 76% 73%); /* #adc6ff */
+  --primary-foreground: hsl(220 100% 13%); /* #001a42 */
+  --muted: hsl(217 33% 17%);
+  --muted-foreground: hsl(216 28% 73%); /* #b7c8e1 */
+  --border: hsl(0 0% 100% / 0.1);
+  --input: hsl(0 0% 100% / 0.1);
+  --ring: hsl(213 76% 73%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --accent: hsl(213 100% 37%);
+  --accent-foreground: hsl(0 0% 100%);
+  --popover: hsl(217 33% 17%);
+  --popover-foreground: hsl(228 67% 94%);
+  --secondary: hsl(216 28% 73%);
+  --secondary-foreground: hsl(220 100% 10%);
+  --sidebar: hsl(222 47% 6%);
+  --sidebar-foreground: hsl(228 67% 94%);
+  --sidebar-accent: hsl(217 33% 17%);
+  --sidebar-accent-foreground: hsl(228 67% 94%);
+  --sidebar-border: hsl(0 0% 100% / 0.1);
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+html {
+  font-size: 140%;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+  vertical-align: middle;
+}
